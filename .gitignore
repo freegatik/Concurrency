@@ -1,0 +1,12 @@
+# Compiled binaries (each demo compiles to a name without extension)
+01
+02
+03
+04
+05
+06
+07
+*_tsan
+*.o
+*.out
+*.dSYM/
